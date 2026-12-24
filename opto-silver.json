@@ -1,5 +1,5 @@
 {
     "url": "https://storedraumen.gumroad.com/l/optosilver",
-    "version": "1.0.5",
-    "notes": "Gumroad release: DSP & calibration fixes, stress-tested stability, VST3/CLAP/Standalone."
+    "version": "1.0.6",
+    "notes": "Improved program-dependent opto soak, True Pair Unit B stereo spread, and Gumroad release."
 }
