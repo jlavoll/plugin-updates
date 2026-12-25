@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "url": "https://storedraumen-games.itch.io/draumar",
-  "notes": "Added clickable version badge update checker."
+  "url": "https://storedraumen.gumroad.com/l/admwpq",
+  "version": "1.2.1",
+  "notes": "New 3-column Lab View, clearer Deep Edit navigation, Tape Delay stability fix, FX tail flush on preset switch, and persistent DAW preset names."
 }
